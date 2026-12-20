@@ -94,3 +94,41 @@ This project was completed as part of **PipeIt Weekend by SKILL.SCH**.
 Project repository: https://github.com/oserieme/pipeit-weekend
 
 Live website: https://oserieme.github.io/pipeit-weekend/
+
+What I Learned
+
+During this project, I learned:
+
+How to create automated workflows using GitHub Actions.
+
+How to use GitHub Actions to test my project automatically.
+
+How to create my own custom GitHub Action.
+
+How to automate the build and deployment of a website.
+
+How to use GitHub Pages to host a website.
+
+How to monitor workflow runs and understand whether they pass or fail.
+
+Challenges I Faced
+
+One of my biggest challenges was understanding how the different workflow files work together.
+
+I also had difficulties setting up my custom GitHub Action and understanding how the pipeline handles errors.
+
+With practice and troubleshooting, I was able to get my workflows running successfully.
+
+What I Would Add Next
+
+In the future, I would like to:
+
+Add more automated tests to my project.
+
+Improve the design of my website.
+
+Learn more about advanced GitHub Actions.
+
+Add notifications when a pipeline fails.
+
+Explore deploying applications to cloud platforms such as Microsoft Azure.
